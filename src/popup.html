@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Count Pictures</title>
+    <link rel="stylesheet" href="popup.css" />
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="/icons/icon128.png" alt="" />
+      <div class="titles">
+        <h1>Count Pictures</h1>
+        <p id="page" class="page"></p>
+      </div>
+    </header>
+
+    <p id="status" class="status" role="status">Counting images…</p>
+
+    <main id="result" hidden>
+      <p class="total" aria-live="polite">
+        <span id="total" class="total-number">0</span>
+        <span id="total-label">images on this page</span>
+      </p>
+
+      <div class="bar" aria-hidden="true">
+        <span id="bar-img" class="kind-img"></span>
+        <span id="bar-svg" class="kind-svg"></span>
+        <span id="bar-css" class="kind-css"></span>
+      </div>
+
+      <ul class="breakdown">
+        <li class="kind-img">Image tags <code>&lt;img&gt;</code><span id="count-img" class="num">0</span></li>
+        <li class="kind-svg">SVG graphics <code>&lt;svg&gt;</code><span id="count-svg" class="num">0</span></li>
+        <li class="kind-css">CSS images <code>url()</code><span id="count-css" class="num">0</span></li>
+      </ul>
+
+      <p
+        id="hidden-note"
+        class="hidden-note"
+        title="For example display: none, invisible or transparent elements, and 1×1 px tracking pixels"
+        hidden
+      ></p>
+
+      <div class="actions">
+        <button id="highlight" class="primary" type="button">Highlight on page</button>
+        <button id="recount" class="secondary" type="button">Recount</button>
+      </div>
+    </main>
+  </body>
+</html>

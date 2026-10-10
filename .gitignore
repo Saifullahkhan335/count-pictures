@@ -1,0 +1,6 @@
+.DS_Store
+
+# Packaged builds (see README) and the private key Chrome creates when packing
+*.zip
+*.crx
+*.pem
